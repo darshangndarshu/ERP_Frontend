@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="100" fill="#FF7043" />
+  <!-- Neck -->
+  <rect x="88" y="115" width="24" height="30" fill="#F8D3B8" />
+  <!-- Face -->
+  <ellipse cx="100" cy="90" rx="36" ry="42" fill="#FDE2CF" />
+  <!-- Hair & Beard -->
+  <path d="M60 75 C60 40 80 35 100 35 C120 35 140 40 140 75 C132 60 118 55 100 55 C82 55 68 60 60 75 Z" fill="#263238" />
+  <path d="M78 108 C80 125 120 125 122 108 C115 116 85 116 78 108 Z" fill="#263238" />
+  <!-- Eyes -->
+  <circle cx="86" cy="88" r="3.5" fill="#212121" />
+  <circle cx="114" cy="88" r="3.5" fill="#212121" />
+  <!-- Glasses -->
+  <rect x="76" y="80" width="20" height="15" rx="3" fill="none" stroke="#37474F" stroke-width="2.5" />
+  <rect x="104" y="80" width="20" height="15" rx="3" fill="none" stroke="#37474F" stroke-width="2.5" />
+  <line x1="96" y1="87" x2="104" y2="87" stroke="#37474F" stroke-width="2.5" />
+  <!-- Coat/Shirt -->
+  <path d="M40 180 C40 145 75 135 100 135 C125 135 160 145 160 180 Z" fill="#1E88E5" />
+  <polygon points="100,135 90,165 100,180 110,165" fill="#FFA726" />
+</svg>
